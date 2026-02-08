@@ -1,0 +1,123 @@
+/* ================================
+   SECTION
+================================ */
+
+.soluciones {
+    padding: 140px 0;
+    background: radial-gradient(
+      circle at top,
+      #141824,
+      #0b0e13 70%
+    );
+    text-align: center;
+  }
+  
+  /* ================================
+     TITLES
+  ================================ */
+  
+  .soluciones h2 {
+    font-size: 2.6rem;
+    margin-bottom: 12px;
+  }
+  
+  .soluciones-subtitle {
+    color: #b0b0b0;
+    margin-bottom: 80px;
+  }
+  
+  /* ================================
+     GRID
+  ================================ */
+  
+  .soluciones-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  
+  /* ================================
+     CARD
+  ================================ */
+  
+  .solucion-card {
+    background: #141824;
+    padding: 46px 36px;
+    border-radius: 26px;
+    border: 1px solid rgba(255,255,255,0.06);
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    position: relative;
+  }
+  
+  /* Hover glow */
+  .solucion-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.45);
+  }
+  
+  /* Card destacada */
+  .solucion-card.featured {
+    border: 1px solid rgba(255,176,0,0.6);
+    box-shadow: 0 0 40px rgba(255,176,0,0.15);
+  }
+  
+  /* ================================
+     ICON
+  ================================ */
+  
+  .icon {
+    font-size: 2.4rem;
+    display: inline-block;
+    margin-bottom: 16px;
+  }
+  
+  /* ================================
+     TEXT
+  ================================ */
+  
+  .solucion-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+  
+  .solucion-card p {
+    color: #c0c0c0;
+    margin-bottom: 18px;
+  }
+  
+  .solucion-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .solucion-card li {
+    color: #b0b0b0;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 16px;
+  }
+  
+  .solucion-card li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #ffb000;
+  }
+  
+  /* ================================
+     RESPONSIVE
+  ================================ */
+  
+  @media (max-width: 900px) {
+    .soluciones-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .soluciones h2 {
+      font-size: 2.2rem;
+    }
+  }
+  
+  

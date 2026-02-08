@@ -1,0 +1,66 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ffffff;
+  background: #0b0e13;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ffffff;
+  background: #0b0e13;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* Body text */
+p {
+  font-weight: 400;
+  color: #d0d0d0;
+}
+
+/* Buttons */
+button {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+
+/* Body text */
+p {
+  font-weight: 400;
+  color: #d0d0d0;
+}
+
+/* Buttons */
+button {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}

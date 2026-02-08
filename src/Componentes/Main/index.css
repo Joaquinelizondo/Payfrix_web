@@ -1,0 +1,138 @@
+/* ================================
+   MAIN HERO
+================================ */
+
+.main {
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+    background: radial-gradient(
+      circle at top,
+      #1a1f2e,
+      #0b0e13 70%
+    );
+  }
+  
+  /* ================================
+     CONTENIDO
+  ================================ */
+  
+  .main-inner {
+    max-width: 720px;
+  }
+  
+  /* ================================
+     TITULO
+  ================================ */
+  
+  .main h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  }
+  
+  /* ================================
+     TEXTO
+  ================================ */
+  
+  .main p {
+    color: #d0d0d0;
+    font-size: 1.15rem;
+    max-width: 520px;
+    margin-bottom: 36px;
+  }
+  
+  /* ================================
+     ACCIONES
+  ================================ */
+  
+  .main-actions {
+    display: flex;
+    gap: 18px;
+  }
+  
+  /* ================================
+     BOTÓN PRINCIPAL
+  ================================ */
+  
+  .primary-btn {
+    background: #ffb000;
+    color: #0b0e13;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+  }
+  
+  .primary-btn:hover {
+    background: #ffc533;
+    transform: translateY(-1px);
+  }
+  
+  /* ================================
+     BOTÓN SECUNDARIO
+  ================================ */
+  
+  .secondary-btn {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease, border 0.2s ease;
+  }
+  
+  .secondary-btn:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.5);
+  }
+  
+  /* ================================
+     TABLET
+  ================================ */
+  
+  @media (max-width: 900px) {
+  
+    .main h1 {
+      font-size: 2.8rem;
+    }
+  
+    .main p {
+      font-size: 1.05rem;
+    }
+  }
+  
+  /* ================================
+     MOBILE
+  ================================ */
+  
+  @media (max-width: 600px) {
+  
+    .main {
+      min-height: calc(100vh - 64px);
+    }
+  
+    .main h1 {
+      font-size: 2.3rem;
+    }
+  
+    .main-actions {
+      flex-direction: column;
+    }
+  
+    .primary-btn,
+    .secondary-btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  
